@@ -4,6 +4,7 @@ The most compelling answer I can think of is greater interoperability. In other 
 
 1. Use Obsidian’s translation plugins to directly translate the book’s content.
 2. Use Obsidian’s AI plugins to interact directly with the book’s content.
+3. Create bidirectional links between a specific note, heading, or block within the book’s content and my own notes.
 
 This interoperability also complements consistency. Once the book’s content becomes part of Obsidian, it can naturally share Obsidian’s themes, fonts, and layout management (I don’t want to delve into other platforms, but Windows’ window management clearly makes Obsidian’s internal layout management feel superior). It also benefits from Obsidian’s shortcut schemes, content backup solutions, and multi-platform content synchronization (many excellent EPUB readers are limited to a single platform).
 
